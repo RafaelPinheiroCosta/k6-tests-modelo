@@ -1,0 +1,15 @@
+{
+  "name": "k6-tests-modelo",
+  "version": "1.0.0",
+  "description": "Projeto modelo de testes de performance com k6 para API Spring Boot com autenticação JWT.",
+  "scripts": {
+    "smoke:login": "k6 run tests/01-smoke-login.js",
+    "smoke:me": "k6 run tests/02-smoke-auth-me.js",
+    "load:usuarios": "k6 run tests/03-load-listar-usuarios.js",
+    "stress:usuarios": "k6 run tests/04-stress-listar-usuarios.js",
+    "spike:usuarios": "k6 run tests/05-spike-listar-usuarios.js",
+    "soak:usuarios": "k6 run tests/06-soak-listar-usuarios.js",
+    "cadastro:publico": "k6 run tests/07-cadastro-publico.js",
+    "fluxo:completo": "k6 run tests/08-fluxo-completo.js"
+  }
+}
