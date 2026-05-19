@@ -1,4 +1,4 @@
-export const BASE_URL = __ENV.BASE_URL || 'https://carteirinha-digital-backend-api.onrender.com';
+export const BASE_URL = __ENV.BASE_URL || 'http://localhost:8080';
 
 export const ADMIN_EMAIL = __ENV.ADMIN_EMAIL || 'admin@senai.com';
 export const ADMIN_SENHA = __ENV.ADMIN_SENHA || 'admin123';
