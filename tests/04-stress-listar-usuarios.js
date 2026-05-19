@@ -1,3 +1,21 @@
+/**
+ * TESTE DE STRESS
+ * 
+ * Objetivo:
+ * Forçar a aplicação além da carga normal
+ * para identificar limites e gargalos.
+ * 
+ * O que este teste verifica:
+ * - Comportamento sob alta carga
+ * - Lentidão extrema
+ * - Erros HTTP
+ * - Ponto de degradação do sistema
+ * 
+ * Quando usar:
+ * - Descobrir limite da infraestrutura
+ * - Identificar gargalos
+ * - Validar resiliência da API
+ */
 import http from 'k6/http';
 import { BASE_URL } from '../config/environments.js';
 import { login, authHeaders } from '../helpers/auth.js';

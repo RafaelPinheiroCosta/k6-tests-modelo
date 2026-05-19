@@ -1,3 +1,21 @@
+/**
+ * TESTE DE SPIKE
+ * 
+ * Objetivo:
+ * Simular um pico repentino de acessos.
+ * 
+ * O que este teste verifica:
+ * - Reação da aplicação a explosões de tráfego
+ * - Recuperação após pico
+ * - Escalabilidade
+ * - Estabilidade em acessos repentinos
+ * 
+ * Exemplo real:
+ * - Promoção
+ * - Evento ao vivo
+ * - Liberação de matrícula
+ * - Grande quantidade de logins simultâneos
+ */
 import http from 'k6/http';
 import { BASE_URL } from '../config/environments.js';
 import { login, authHeaders } from '../helpers/auth.js';

@@ -1,3 +1,23 @@
+/**
+ * TESTE END-TO-END (FLUXO COMPLETO)
+ * 
+ * Objetivo:
+ * Simular um fluxo real completo de uso da API.
+ * 
+ * Fluxo executado:
+ * - Login
+ * - Autenticação JWT
+ * - Consulta de usuário autenticado
+ * - Listagem de usuários
+ * - Cadastro de novo usuário
+ * 
+ * O que este teste verifica:
+ * - Integração entre endpoints
+ * - Funcionamento do fluxo completo
+ * - Tempo total da operação
+ * - Estabilidade geral da API
+ */
+
 import http from 'k6/http';
 import { sleep } from 'k6';
 import { BASE_URL } from '../config/environments.js';

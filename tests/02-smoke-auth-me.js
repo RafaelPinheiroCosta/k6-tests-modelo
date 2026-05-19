@@ -1,3 +1,21 @@
+/**
+ * TESTE SMOKE DE AUTENTICAÇÃO
+ * 
+ * Objetivo:
+ * Validar se um usuário autenticado consegue acessar
+ * um endpoint protegido usando JWT.
+ * 
+ * O que este teste verifica:
+ * - Login funcionando
+ * - Token JWT válido
+ * - Autorização Bearer funcionando
+ * - Endpoint /auth/me respondendo corretamente
+ * 
+ * Quando usar:
+ * - Validar autenticação da API
+ * - Testar segurança básica
+ * - Confirmar funcionamento do JWT
+ */
 import http from 'k6/http';
 import { BASE_URL } from '../config/environments.js';
 import { login, authHeaders } from '../helpers/auth.js';

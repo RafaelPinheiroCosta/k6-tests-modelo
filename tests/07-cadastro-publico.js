@@ -1,3 +1,19 @@
+/**
+ * TESTE DE CADASTRO
+ * 
+ * Objetivo:
+ * Validar o endpoint de cadastro de usuários.
+ * 
+ * O que este teste verifica:
+ * - Criação de usuários
+ * - Requisição multipart/form-data
+ * - Validação do endpoint POST
+ * - Tempo de resposta do cadastro
+ * 
+ * Observação:
+ * Este teste utiliza dados dinâmicos para evitar
+ * conflitos de e-mail e CPF duplicados.
+ */
 import http from 'k6/http';
 import { BASE_URL } from '../config/environments.js';
 import { gerarCadastroPublico } from '../helpers/payloads.js';

@@ -1,3 +1,20 @@
+/**
+ * TESTE SMOKE
+ * 
+ * Objetivo:
+ * Validar rapidamente se o endpoint de login está funcionando.
+ * 
+ * O que este teste verifica:
+ * - Se a API responde corretamente ao login
+ * - Se o status HTTP retornado é 200
+ * - Se o token JWT é retornado
+ * 
+ * Quando usar:
+ * - Após subir a aplicação
+ * - Após deploy
+ * - Em pipelines CI/CD
+ * - Antes de executar testes maiores
+ */
 import { login } from '../helpers/auth.js';
 
 export const options = {

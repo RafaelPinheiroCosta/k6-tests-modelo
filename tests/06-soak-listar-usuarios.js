@@ -1,3 +1,21 @@
+/**
+ * TESTE SOAK (LONGA DURAÇÃO)
+ * 
+ * Objetivo:
+ * Manter carga constante por muito tempo
+ * para detectar problemas acumulativos.
+ * 
+ * O que este teste verifica:
+ * - Vazamento de memória
+ * - Consumo crescente de recursos
+ * - Estabilidade prolongada
+ * - Queda gradual de desempenho
+ * 
+ * Quando usar:
+ * - Validar estabilidade de produção
+ * - Detectar memory leaks
+ * - Testar aplicações críticas
+ */
 import http from 'k6/http';
 import { sleep } from 'k6';
 import { BASE_URL } from '../config/environments.js';

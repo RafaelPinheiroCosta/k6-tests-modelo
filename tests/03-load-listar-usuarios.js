@@ -1,3 +1,21 @@
+/**
+ * TESTE DE CARGA (LOAD TEST)
+ * 
+ * Objetivo:
+ * Simular múltiplos usuários acessando simultaneamente
+ * a listagem de usuários da API.
+ * 
+ * O que este teste verifica:
+ * - Tempo médio de resposta
+ * - Percentil p95
+ * - Quantidade de requisições suportadas
+ * - Estabilidade sob carga moderada
+ * 
+ * Quando usar:
+ * - Validar desempenho normal da aplicação
+ * - Medir capacidade média da API
+ * - Comparar performance entre versões
+ */
 import http from 'k6/http';
 import { BASE_URL } from '../config/environments.js';
 import { login, authHeaders } from '../helpers/auth.js';
